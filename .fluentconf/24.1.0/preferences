@@ -1,0 +1,404 @@
+{
+    "version": "24.1",
+    "ROOT": {
+        "Appearance": {
+            "ApplicationFontSize": "13",
+            "AxisTriad": "true",
+            "ColorTheme": "Dark",
+            "Completer": "false",
+            "CustomTitleBar": "false",
+            "DefaultView": "Isometric",
+            "GraphicsBackgroundColor1": "#212121",
+            "GraphicsBackgroundColor2": "#616161",
+            "GraphicsBackgroundStyle": "Top Bottom Gradient",
+            "GraphicsColorTheme": "Gray Gradient",
+            "GraphicsDefaultManualFaceColor": "red",
+            "GraphicsDefaultManualNodeColor": "blue",
+            "GraphicsEdgeColor": "#000000",
+            "GraphicsForegroundColor": "#E6E6E6",
+            "GraphicsPartitionBoundaryColor": "#FF00FF",
+            "GraphicsSurfaceColor": "#FFFFFF",
+            "GraphicsTitleWindowFramecolor": "#000000",
+            "GraphicsView": "Perspective",
+            "GraphicsWallFaceColor": "#e0e0e0",
+            "GroupByTreeView": "Zone Type",
+            "ModelColorScheme": "Classic",
+            "NumberOfFilesRecentlyUsed": "4",
+            "NumberOfPastelColors": "12",
+            "PastelColorSaturation": "0.17999999999999999",
+            "PastelColorValue": "0.97999999999999998",
+            "QuickPropertyView": "true",
+            "Ruler": "false",
+            "ShowEnabledModels": "false",
+            "ShowInterfaceChildrenZone": "false",
+            "ShowModelEdges": "false",
+            "SolutionModeEdgeColorInMeshingMode": "true",
+            "SurfaceEmissivity": "0",
+            "SurfaceSpecularity": "0.29999999999999999",
+            "SurfaceSpecularityForContours": "0",
+            "Titles": "false",
+            "TitlesBorderOffset": "0.0050000000000000001",
+            "AnsysLogo": {
+                "Color": "White",
+                "Visible": "false"
+            },
+            "Charts": {
+                "CurveColors": "Modern",
+                "EnableOpenGLForModernPlots": "true",
+                "LegendAlignment": "Bottom",
+                "LegendVisibility": "true",
+                "ModernPlotsEnabled": "true",
+                "ModernPlotsPointsThreshold": "true",
+                "PlotsBehavior": "Switch to the standard plotting format and behavior",
+                "PrintPlotData": "false",
+                "PrintResidualsData": "0",
+                "Threshold": "50000",
+                "TooltipInterpolation": "true",
+                "Font": {
+                    "Axes": "Rubik,10,-1,5,50,0,0,0,0,0,Regular",
+                    "AxesTitles": "Rubik,10,-1,5,50,0,0,0,0,0,Regular",
+                    "Legend": "Rubik,10,-1,5,50,0,0,0,0,0,Regular",
+                    "Title": "Rubik,10,-1,5,75,0,0,0,0,0,Bold"
+                },
+                "TextColor": {
+                    "Axes": "#E6E6E6",
+                    "AxesTitles": "#E6E6E6",
+                    "Legend": "#E6E6E6",
+                    "Title": "#E6E6E6"
+                }
+            },
+            "Selections": {
+                "EnableHighlightEdgeTransparency": "true",
+                "GeneralDisplacement": "-4",
+                "HighlightEdgeColor": "#FFFF00",
+                "HighlightEdgeWeight": "3",
+                "HighlightFaceColor": "#00FF00",
+                "HighlightGloss": "5",
+                "HighlightSpecularComponent": "light green",
+                "HighlightTransparency": "0.29999999999999999",
+                "MouseHoverProbeValuesEnabled": "true",
+                "MouseOverHighlightEnabled": "false",
+                "ProbeTooltipHideDelayTimer": "15000",
+                "ProbeTooltipShowDelayTimer": "50"
+            }
+        },
+        "GPUApp": {
+            "AlphaFeatures": "false"
+        },
+        "General": {
+            "AdvancedPartition": "Laplace Auto-Partition",
+            "AutomaticTranscript": "true",
+            "DefaultIOFormat": "CFF",
+            "DockEditor": "false",
+            "FlowModel": "k-omega (SST)",
+            "IdleTimeout": "0",
+            "ImportPhysicsVolumeDefinitions": "Maximize physics volumes",
+            "InitialPhysicsVolumeDefinitions": "Minimize physics volumes",
+            "SkipCreationOfGroupsPointingToSingleEntity": "false",
+            "UTLCreatePhysicsOnModeChange": "true",
+            "UTLMode": "false",
+            "StartupMessages": {
+                "ColorThemeChangeMessage": "false",
+                "KeyBehavioralChangesMessage": "true",
+                "QAServiceMessage": "true"
+            }
+        },
+        "Graphics": {
+            "AnimationOption": "All",
+            "BackfaceCull": "true",
+            "DoubleBuffering": "true",
+            "EnableNonObjectBasedWorkflow": "false",
+            "EventPollInterval": "8",
+            "EventPollTimeout": "4000",
+            "ForceKeyFrameAnimationMarkersToOff": "true",
+            "GraphicsWindowLineWidth": "Automatic",
+            "GraphicsWindowPointSymbol": "(+)",
+            "HiddenSurfaceRemovalMethod": "Hardware Z-buffer",
+            "HigherResolutionGraphicsWindowLineWidth": "2",
+            "LowerResolutionGraphicsWindowLineWidth": "1",
+            "MarkerDrawingMode": "fastest",
+            "MaxGraphicsTextSize": "30",
+            "MinGraphicsTextSize": "5",
+            "PlotLegendMargin": "0.074999999999999997",
+            "PointToolSize": "50",
+            "RemovePartitionLines": "true",
+            "RemovePartitionLinesTolerance": "10",
+            "RotationCenterpointVisible": "false",
+            "ScrollWheelEventEndTimer": "300",
+            "SetCameraNormalToSurfaceIncrements": "100",
+            "ShowHiddenLines": "false",
+            "ShowHiddenSurfaces": "false",
+            "SurfaceGeneralDisplacement": "0",
+            "SwitchToOpenGLForRemoteVisualization": "false",
+            "TestUseExternalFunction": "__________None",
+            "TextWindowLineWidth": "Automatic",
+            "BoundaryMarkers": {
+                "ColorOption": "Fixed",
+                "Enabled": "true",
+                "ExcludeFromBounding": "false",
+                "InletColor": "#0000FF",
+                "MarkerFraction": "0.29999999999999999",
+                "MarkerSizeLimitingScaleMultiplier": "0.035000000000000003",
+                "MarkersLimit": "20",
+                "OutletColor": "#FF0000",
+                "ScaleMarker": "3",
+                "ShowInletMarkers": "true",
+                "ShowOutletMarkers": "true"
+            },
+            "ColormapSettings": {
+                "Alignment": "Left",
+                "AspectRatioWhenHorizontal": "4.7999999999999998",
+                "AspectRatioWhenVertical": "6",
+                "AutoRefitOnResize": "true",
+                "AutomaticResize": "true",
+                "BorderStyle": "On Hover",
+                "Colormap": "field-velocity",
+                "IsolinesPositionOffset": "0",
+                "Labels": "true",
+                "Levels": "100",
+                "LogScale": "false",
+                "MajorLengthToScreenRatioWhenHorizontal": "0.59999999999999998",
+                "MajorLengthToScreenRatioWhenVertical": "0.54000000000000004",
+                "MarginFromEdgeToScreenRatio": "0.02",
+                "MaxSizeScaleFactor": "2",
+                "MinSizeScaleFactor": "0.01",
+                "NumberFormatPrecision": "2",
+                "NumberFormatType": "exponential",
+                "PreserveAspectRatioForHardcopy": "false",
+                "ShowColormap": "true",
+                "SkipValue": "9",
+                "TextBehavior": "Automatic",
+                "TextFontAutomaticHorizontalSize": "0.14999999999999999",
+                "TextFontAutomaticSize": "0.090999999999999998",
+                "TextFontAutomaticUnits": "wru",
+                "TextFontAutomaticVerticalSize": "0.032000000000000001",
+                "TextFontFixedHorizontalSize": "12",
+                "TextFontFixedSize": "10",
+                "TextFontFixedUnits": "points",
+                "TextFontFixedVerticalSize": "12",
+                "TextFontName": "Helvetica",
+                "TextTruncationLimitForHorizontalColormaps": "50",
+                "TextTruncationLimitForVerticalColormaps": "25",
+                "Type": "Smooth",
+                "UseNoSubWindows": "false"
+            },
+            "EmbeddedWindows": {
+                "DefaultEmbeddedMeshWindowsView": "false",
+                "DefaultEmbeddedWindowsView": "false",
+                "SaveEmbeddedWindowLayout": "true",
+                "ShowBorderForEmbeddedWindow": "true"
+            },
+            "ExportVideoSettings": {
+                "VideoFPS": "15",
+                "VideoFormat": "MPEG",
+                "VideoQuality": "Best",
+                "VideoResoutionX": "960",
+                "VideoResoutionY": "720",
+                "VideoScale": "100%",
+                "VideoSmoothScaling": "true",
+                "VideoUseFrameResolution": "true",
+                "AdvancedVideoQualityOptions": {
+                    "BitRateQuality": "High",
+                    "Bitrate": "20000",
+                    "CompressionMethod": "MPEG4V2",
+                    "EnableH264": "true"
+                }
+            },
+            "GraphicsEffects": {
+                "AmbientOcclusionEnabled": "false",
+                "AmbientOcclusionQuality": "nice",
+                "AmbientOcclusionStrength": "1",
+                "AntiAliasing": "true",
+                "BloomBlur": "5",
+                "BloomEnabled": "false",
+                "BloomStrength": "1",
+                "GridColor": "#303030",
+                "GridPlaneCount": "-20",
+                "GridPlaneEnabled": "true",
+                "GridPlaneOffset": "5",
+                "GridPlaneSizeFactor": "5",
+                "PlaneDirection": "Automatic",
+                "ReflectionsEnabled": "true",
+                "ShadowMapEnabled": "false",
+                "ShowEdgeReflections": "true",
+                "ShowMarkerReflections": "false",
+                "SimpleShadowsEnabled": "true",
+                "UpdateAfterMouseRelease": "true"
+            },
+            "HardcopySettings": {
+                "ExportEdgesForAVZ": "true",
+                "HardcopyDriver": "PNG",
+                "HardcopyLineWidth": "1",
+                "HardwareImageAccel": "true",
+                "PostScriptPermissionOverride": "true",
+                "RetainColormapPosForAVZ": "true",
+                "SaveEmbeddedHardcopiesSeparately": "false",
+                "SaveEmbeddedWindowsInHardcopy": "true",
+                "TransparentEmbeddedWindows": "false"
+            },
+            "Lighting": {
+                "AmbientLightIntensity": "0.69999999999999996",
+                "Headlight": "On",
+                "HeadlightIntensity": "0.80000000000000004",
+                "LightingMethod": "Automatic"
+            },
+            "ManageHoopsMemory": {
+                "Enabled": "true",
+                "HSFImportLimit": "100"
+            },
+            "MaterialEffects": {
+                "DecimationFilter": "mipmap",
+                "ParameterizationSource": "world",
+                "TilingStyle": "repeat"
+            },
+            "MeshingMode": {
+                "GraphicsWindowDisplayTimeout": "false",
+                "GraphicsWindowDisplayTimeoutValue": "60"
+            },
+            "Performance": {
+                "OptimizeFor": "Automatic",
+                "RatioOfTargetFrameRateToClassifyHeavyGeometry": "0.29999999999999999",
+                "RatioOfTargetFrameRateToDeclassifyHeavyGeometry": "5000",
+                "FastDisplayMode": {
+                    "Culling": "5",
+                    "FacesShown": "true",
+                    "MarkersDecimation": "0.65000000000000002",
+                    "NodesShown": "true",
+                    "PerimeterEdgesShown": "false",
+                    "SilhouetteShown": "false",
+                    "Status": "Automatic",
+                    "Transparency": "false"
+                },
+                "MinimumFrameRate": {
+                    "DynamicAdjustment": "true",
+                    "Enabled": "false",
+                    "FixedCullingValue": "10",
+                    "MaximumCullingThreshold": "100",
+                    "MinimumCullingThreshold": "10",
+                    "TargetFPS": "22"
+                }
+            },
+            "Transparency": {
+                "AlgorithmForModernDrivers": "depth peeling",
+                "DepthPeelingLayers": "2",
+                "DepthPeelingPreference": "nicest",
+                "QuickMoves": "off",
+                "ZSortOptions": "fast"
+            },
+            "VectorSettings": {
+                "Arrow3DRadius1Factor": "0.050000000000000003",
+                "Arrow3DRadius2Factor": "0.14999999999999999",
+                "Arrowhead3DRadius1Factor": "0.050000000000000003",
+                "LineArrow3DPerpendicularRadius": "0.10000000000000001"
+            }
+        },
+        "MatProApp": {
+            "BetaFeatures": "false",
+            "Focus": "true",
+            "MeshNaming": "Topology based naming",
+            "Tracking": "false",
+            "Warning": "false",
+            "CheckExpression": {
+                "Cdot": "0",
+                "Coordinates": "0",
+                "Dvv": "0",
+                "Edot": "0",
+                "Gdot": "0",
+                "Giesekus": "0",
+                "Pressure": "0",
+                "Species": "0",
+                "Temperature": "300",
+                "Time": "0",
+                "Velocities": "0",
+                "Vorticity": "0"
+            }
+        },
+        "MeshingWorkflow": {
+            "CheckpointingOption": "Write mesh files",
+            "SaveCheckpointFiles": "true",
+            "SaveWftFileWithMesh": "true",
+            "TempFolder": "",
+            "TemplatesFolder": "",
+            "Verbosity": "off",
+            "DrawSettings": {
+                "AutoDraw": "auto",
+                "FaceZoneLimit": "10000",
+                "FacetLimit": "5000000"
+            }
+        },
+        "Navigation": {
+            "MouseMapping": {
+                "MOUSEMAPTHEME": "Default",
+                "Additional": {
+                    "CTRLLMBCLICK": "Select Toggle",
+                    "CTRLLMBDRAG": "Box Select Toggle",
+                    "CTRLMMBCLICK": "None",
+                    "CTRLMMBDRAG": "Pan",
+                    "CTRLRMBCLICK": "Probe",
+                    "CTRLRMBDRAG": "None",
+                    "MOUSEPROBE": "long description",
+                    "MOUSEWHEEL": "Zoom",
+                    "MOUSEWHEELSENSITIVITY": "0.125",
+                    "REVERSEWHEELDIRECTION": "false",
+                    "SHIFTLMBCLICK": "None",
+                    "SHIFTLMBDRAG": "Box Select Add",
+                    "SHIFTMMBCLICK": "None",
+                    "SHIFTMMBDRAG": "Roll Zoom",
+                    "SHIFTRMBCLICK": "Fit to Window",
+                    "SHIFTRMBDRAG": "None"
+                },
+                "Basic": {
+                    "LMB": "Box Select",
+                    "LMBCLICK": "Select",
+                    "MMB": "Rotate (Pan in 2D)",
+                    "MMBCLICK": "Set View Center",
+                    "RMB": "None",
+                    "RMBCLICK": "Show Menu or Probe"
+                }
+            }
+        },
+        "ParametricStudy": {
+            "LayoutOptions": {
+                "CurrentCaseParameters": "false",
+                "ParametricStudyTree": "true"
+            },
+            "UpdateOptions": {
+                "AutoRefreshTime": "60",
+                "CaptureSimReportData": "true",
+                "EnableAutoRefresh": "true",
+                "SaveProjectAfterDPUpdate": "true",
+                "WriteData": "false"
+            }
+        },
+        "Simulation": {
+            "FlowModel": "k-omega (SST)",
+            "LocalResidualScaling": "false",
+            "PdfCombustionRobustNumerics": "false",
+            "ReportDefinitions": {
+                "AutomaticPlotFile": "true",
+                "ReportPlotHistoryDataSize": "1000"
+            }
+        },
+        "TurboWorkflow": {
+            "CheckpointingOption": "Write case files",
+            "SaveCheckpointFiles": "true",
+            "FaceZoneSettings": {
+                "BladeRegion": "*bld*, *blade*, *vane*",
+                "FZSearchOrder": "*int*, *def*, *bld*, *tip*2*, *tip*b*, *tip*out*, *tip*, *sym*, *per*2*, *per*b*, *high*per*, *per*, *cas*, *blade*, *vane*, *hub*, *shr*, *in*, *out*",
+                "HubRegion": "*hub*",
+                "InletRegion": "*in*",
+                "InteriorRegion": "*int*, *def*",
+                "OutletRegion": "*out*",
+                "Periodic1Region": "*per*",
+                "Periodic2Region": "*per*2*, *per*b*, *high*per*",
+                "ShroudRegion": "*shr*, *cas*",
+                "SymmetryRegion": "*sym*",
+                "Tip1Region": "*tip*",
+                "Tip2Region": "*tip*2*, *tip*b*, *tip*out*"
+            },
+            "GraphicsSettings": {
+                "AutoDraw": "true"
+            }
+        }
+    }
+}
